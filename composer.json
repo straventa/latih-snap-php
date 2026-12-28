@@ -1,0 +1,23 @@
+{
+    "name": "straventa/latih-snap",
+    "description": "Verify and sign SNAP BI payment callbacks and requests. Unofficial.",
+    "license": "Apache-2.0",
+    "type": "library",
+    "require": {
+        "php": ">=8.2",
+        "ext-openssl": "*"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "11.5.58"
+    },
+    "autoload": {
+        "psr-4": { "Straventa\\LatihSnap\\": "src/" }
+    },
+    "autoload-dev": {
+        "psr-4": { "Straventa\\LatihSnap\\Tests\\": "tests/" }
+    },
+    "config": {
+        "platform": { "php": "8.2.0" },
+        "sort-packages": true
+    }
+}
